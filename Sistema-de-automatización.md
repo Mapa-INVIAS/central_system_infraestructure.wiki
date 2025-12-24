@@ -1,0 +1,1 @@
+El sistema de automatización corresponde a una cadena de procesos autómata, formada por herramientas internas y servicios paralelos que permiten que se genere la mínima intervención humana para su activación y generación de resultados. No obstante lo hace vulnerable ante 
