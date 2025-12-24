@@ -1,1 +1,4 @@
-El sistema de automatización corresponde a una cadena de procesos autómata, formada por herramientas internas y servicios paralelos que permiten que se genere la mínima intervención humana para su activación y generación de resultados. No obstante lo hace vulnerable ante 
+El sistema de automatización corresponde a una cadena de procesos autómata, formada por herramientas internas y servicios paralelos que permiten que se genere la mínima intervención humana para su activación y generación de resultados. Su arquitectura esta compuesta por una serie de componentes de intercomunicación con API's de servidores de entidades publicas y privadas, contenedores en la nube, lenguajes programación científico, de base de datos y de desarrollo web. Los que permite un despliegue en servidores web, brindando acceso a los usuarios de dispositivos **SMART** ya sea equipos de mesa, personales, celulares entre otros.
+
+Su cadena de proceso inicia con la activación del módulo de "**Generación de insumos**" en el sistema de preprocesamiento y finaliza en el empaquetamiento y lanzamiento de los datos resultado, entrando en un estado de inactividad hasta la próxima de activación.
+
