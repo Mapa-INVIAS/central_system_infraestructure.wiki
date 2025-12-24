@@ -1,5 +1,40 @@
 Bajo este **cookbook** se pretende que el usuario este en capacidad de crear, gestionar y activar el sistema de preprocesamiento del sistema INVIASVIVO el cual contiene el sistema de automatización del mapa de vulnerabilidad faunística de Colombia.
 
+```mermaid
+flowchart LR
+    A[Instalar dependencias] --> B[Configurar APIs externas]
+    B --> C[Preprocesamiento]
+    C --> D[Orquestación de servicios]
+    D --> E[Empaquetamiento de resultados]
+    E --> F[Estado de inactividad]
+
+    %% Subtareas
+    A --> A1[Python3]
+    A --> A2[Conda]
+    A --> A3[Pip]
+
+    B --> B1[Credenciales]
+    B --> B2[Archivo seguro]
+    B --> B3[Validación conexión]
+
+    C --> C1[Contenedor insumos]
+    C --> C2[Script generación]
+    C --> C3[Logs activación]
+
+    D --> D1[Contenedores paralelos]
+    D --> D2[Kubernetes/Compose]
+    D --> D3[Monitoreo métricas]
+
+    E --> E1[Generar CSV/JSON/GeoTIFF]
+    E --> E2[Comprimir resultados]
+    E --> E3[Subir a servidor/cloud]
+
+    F --> F1[Apagar contenedores]
+    F --> F2[Liberar recursos nube]
+    F --> F3[Watchdog próxima ejecución]
+
+```
+
 # 1. Introducción
 
 ## 1.1. Objetivo
