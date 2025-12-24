@@ -1,6 +1,30 @@
 Bajo este **cookbook** se pretende que el usuario este en capacidad de crear, gestionar y activar el sistema de preprocesamiento del sistema INVIASVIVO el cual contiene el sistema de automatización del mapa de vulnerabilidad faunística de Colombia.
 
 ```mermaid
+gantt
+    title Cookbook del Sistema de Automatización
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+
+    section Preparación
+    Instalar dependencias       :done,    des1, 2025-01-01, 5d
+    Configurar APIs externas    :active,  des2, 2025-01-06, 3d
+
+    section Procesamiento
+    Preprocesamiento            :des3, 2025-01-09, 4d
+    Orquestación de servicios   :des4, 2025-01-13, 5d
+
+    section Resultados
+    Empaquetamiento de datos    :des5, 2025-01-18, 3d
+    Subida a servidor/cloud     :des6, 2025-01-21, 2d
+
+    section Finalización
+    Estado de inactividad       :des7, 2025-01-23, 2d
+```
+
+# 1. Introducción
+
+```mermaid
 flowchart LR
     A[Instalar dependencias] --> B[Configurar APIs externas]
     B --> C[Preprocesamiento]
@@ -35,7 +59,40 @@ flowchart LR
 
 ```
 
-# 1. Introducción
+```mermaid
+flowchart LR
+    subgraph Prep[Preparación]
+        A1[Instalar Python3]
+        A2[Instalar Docker]
+        A3[Instalar Node.js]
+        A4[Configurar APIs externas]
+    end
+
+    subgraph Proc[Procesamiento]
+        B1[Preprocesamiento]
+        B2[Orquestación de servicios]
+    end
+
+    subgraph Res[Resultados]
+        C1[Empaquetamiento de datos]
+        C2[Subida a servidor/cloud]
+    end
+
+    subgraph Fin[Finalización]
+        D1[Estado de inactividad]
+    end
+
+    %% Flujo de dependencias
+    A1 --> A4
+    A2 --> A4
+    A3 --> A4
+    A4 --> B1
+    B1 --> B2
+    B2 --> C1
+    C1 --> C2
+    C2 --> D1
+
+```
 
 ## 1.1. Objetivo
 
