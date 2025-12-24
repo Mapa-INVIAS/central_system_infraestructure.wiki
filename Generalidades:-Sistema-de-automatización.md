@@ -2,3 +2,14 @@ El sistema de automatización corresponde a una cadena de procesos autómata, fo
 
 Su cadena de proceso inicia con la activación del módulo de "**Generación de insumos**" en el sistema de preprocesamiento y finaliza en el empaquetamiento y lanzamiento de los datos resultado, entrando en un estado de inactividad hasta la próxima de activación.
 
+
+| Ventajas                                                                 | Desventajas                                                                 |
+|---------------------------------------------------------------------------|------------------------------------------------------------------------------|
+| **Automatización completa**: mínima intervención humana en la activación y generación de resultados. | **Complejidad técnica**: requiere conocimientos avanzados en programación científica, bases de datos y desarrollo web. |
+| **Interoperabilidad**: integración con API’s de entidades públicas y privadas. | **Dependencia externa**: el sistema depende de la disponibilidad y estabilidad de servicios externos. |
+| **Escalabilidad en la nube**: uso de contenedores que permiten despliegues flexibles en servidores web. | **Costos de infraestructura**: el uso de contenedores y servicios en la nube puede incrementar gastos. |
+| **Accesibilidad multiplataforma**: usuarios pueden acceder desde dispositivos SMART (PC, móviles, tablets). | **Mantenimiento continuo**: requiere monitoreo y actualizaciones para garantizar seguridad y rendimiento. |
+| **Eficiencia en procesos**: cadena automatizada desde la generación de insumos hasta el empaquetamiento final. | **Riesgo de inactividad prolongada**: el sistema entra en estado de espera hasta la próxima activación. |
+| **Paralelización de servicios**: ejecución simultánea de herramientas internas y externas. | **Posibles fallos de integración**: errores en la comunicación entre componentes pueden afectar el flujo completo. |
+
+
