@@ -3,3 +3,11 @@ Bajo este cookbook se pretende que el usuario este en capacidad de crear, gestio
 
 ## Introducción
 Este manual muestra lo esencial para ejecutar los procesos requeridos en el sistema, configuraciones y elementos necesarios para sus ejecución exitosa.
+
+## Paso 1: Administración de contenedor (Bucket)
+
+
+## Paso 2: Administración de repositorio (Entorno de trabajo)
+
+
+## Paso 3: 
