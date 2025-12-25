@@ -24,6 +24,8 @@ gantt
 
 # 1. Introducción
 
+El sistema de automatización del mapa de vulnerabilidad se encuentra constituido por herramientas de proceso que reducen la intervención humana para la activación procesos. La fuentes de información (insumos base), son dependientes de sistemas externos evitando costos en el mantenimiento de servidores, no obstante si puede verse como una debilidad futura en caso que la entidad toma la decisiones de realizar modificaciones a su infraestructura (cambio dell endpoin), como en caso que entre en estado de mantenimiento. Esto afecta directamente al desarrollo de procesos y resultados. 
+
 ```mermaid
 flowchart LR
     A[Instalar dependencias] --> B[Configurar APIs externas]
