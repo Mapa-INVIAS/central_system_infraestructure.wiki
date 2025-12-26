@@ -98,6 +98,8 @@ flowchart LR
 
 ## 1.1. Objetivo
 
+Establecer una guía operativa que permita al personal técnico del INVIAS crear, gestionar y activar el sistema de preprocesamiento del entorno INVIASVIVO, incluyendo el módulo de automatización del mapa de vulnerabilidad faunística de Colombia, garantizando condiciones mínimas de reproducibilidad, trazabilidad y estabilidad del flujo. El Cookbook organiza las actividades en etapas (preparación, configuración de APIs, preprocesamiento, orquestación, empaquetamiento y estado de inactividad) para reducir la intervención humana y facilitar la operación periódica del sistema. 
+
 ## 1.2. Alcance
 
 ## 1.3.Usuarios
